@@ -1,0 +1,127 @@
+2026-03-16 07:40:16 - INFO - ======================================================================
+2026-03-16 07:40:16 - INFO - MSc Thesis — Experiment 1: Baseline Attention Degradation (v2)
+2026-03-16 07:40:16 - INFO - Student: Sagar Dangal (ID: 23056338)
+2026-03-16 07:40:16 - INFO - ======================================================================
+2026-03-16 07:40:16 - INFO - Model           : GPT2
+2026-03-16 07:40:16 - INFO - Device          : mps
+2026-03-16 07:40:16 - INFO - Seeds           : 10
+2026-03-16 07:40:16 - INFO - Samples         : 100
+2026-03-16 07:40:16 - INFO - Distances       : [5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55, 60, 65, 70, 75, 80, 85, 90, 95, 100]
+2026-03-16 07:40:16 - INFO - Positions/text  : 30  ← FIX A: sampled per seed
+2026-03-16 07:40:16 - INFO - Outlier removal : IQR method  ← FIX B: removes extreme values
+2026-03-16 07:40:16 - INFO - ======================================================================
+2026-03-16 07:40:16 - INFO - Loading wikitext/wikitext-103-raw-v1
+2026-03-16 07:40:23 - INFO - Loaded 100 samples
+2026-03-16 07:40:23 - INFO - Loading model: GPT2  device=mps
+2026-03-16 07:40:27 - INFO - Model loaded — 124,439,808 parameters
+2026-03-16 07:40:27 - INFO - 
+  Seed 1/10
+2026-03-16 07:40:27 - INFO - Experiment 1 — seed=0  texts=100
+2026-03-16 07:40:29 - DEBUG -   0/100 processed
+2026-03-16 07:41:33 - INFO -   Degradation: 5tok=0.0%, 10tok=52.7%, 15tok=68.3%, 20tok=75.9%, 25tok=81.1%, 30tok=83.5%, 35tok=85.0%, 40tok=86.9%, 45tok=87.0%, 50tok=89.4%, 55tok=89.4%, 60tok=90.3%, 65tok=91.6%, 70tok=91.6%, 75tok=92.0%, 80tok=91.8%, 85tok=91.8%, 90tok=91.7%, 95tok=90.6%, 100tok=14.3%  monotonic=✗ NON-MONOTONIC
+2026-03-16 07:41:33 - INFO -   Outliers removed: dist=5: 0, dist=10: 0, dist=15: 0, dist=20: 0, dist=25: 0, dist=30: 0, dist=35: 0, dist=40: 0, dist=45: 0, dist=50: 0, dist=55: 0, dist=60: 0, dist=65: 0, dist=70: 0, dist=75: 0, dist=80: 0, dist=85: 0, dist=90: 0, dist=95: 0, dist=100: 0
+2026-03-16 07:41:33 - INFO -   Seed 0 saved.
+2026-03-16 07:41:33 - INFO - 
+  Seed 2/10
+2026-03-16 07:41:33 - INFO - Experiment 1 — seed=1  texts=100
+2026-03-16 07:41:35 - DEBUG -   0/100 processed
+2026-03-16 07:42:38 - INFO -   Degradation: 5tok=0.0%, 10tok=52.4%, 15tok=68.9%, 20tok=75.8%, 25tok=81.7%, 30tok=83.6%, 35tok=85.8%, 40tok=87.4%, 45tok=87.9%, 50tok=90.0%, 55tok=90.2%, 60tok=90.6%, 65tok=91.6%, 70tok=91.6%, 75tok=91.6%, 80tok=91.9%, 85tok=91.8%, 90tok=91.6%, 95tok=91.2%, 100tok=23.3%  monotonic=✗ NON-MONOTONIC
+2026-03-16 07:42:38 - INFO -   Outliers removed: dist=5: 0, dist=10: 0, dist=15: 0, dist=20: 0, dist=25: 0, dist=30: 0, dist=35: 0, dist=40: 0, dist=45: 0, dist=50: 0, dist=55: 0, dist=60: 0, dist=65: 0, dist=70: 0, dist=75: 0, dist=80: 0, dist=85: 0, dist=90: 0, dist=95: 0, dist=100: 0
+2026-03-16 07:42:38 - INFO -   Seed 1 saved.
+2026-03-16 07:42:38 - INFO - 
+  Seed 3/10
+2026-03-16 07:42:38 - INFO - Experiment 1 — seed=2  texts=100
+2026-03-16 07:42:40 - DEBUG -   0/100 processed
+2026-03-16 07:43:43 - INFO -   Degradation: 5tok=0.0%, 10tok=51.5%, 15tok=67.7%, 20tok=75.1%, 25tok=81.5%, 30tok=82.8%, 35tok=85.8%, 40tok=87.2%, 45tok=87.5%, 50tok=89.4%, 55tok=89.8%, 60tok=90.0%, 65tok=91.3%, 70tok=91.5%, 75tok=91.7%, 80tok=91.7%, 85tok=91.7%, 90tok=91.5%, 95tok=90.8%, 100tok=11.0%  monotonic=✗ NON-MONOTONIC
+2026-03-16 07:43:43 - INFO -   Outliers removed: dist=5: 0, dist=10: 0, dist=15: 0, dist=20: 0, dist=25: 0, dist=30: 0, dist=35: 0, dist=40: 0, dist=45: 0, dist=50: 0, dist=55: 0, dist=60: 0, dist=65: 0, dist=70: 0, dist=75: 0, dist=80: 0, dist=85: 0, dist=90: 0, dist=95: 0, dist=100: 0
+2026-03-16 07:43:43 - INFO -   Seed 2 saved.
+2026-03-16 07:43:43 - INFO - 
+  Seed 4/10
+2026-03-16 07:43:43 - INFO - Experiment 1 — seed=3  texts=100
+2026-03-16 07:43:45 - DEBUG -   0/100 processed
+2026-03-16 07:44:49 - INFO -   Degradation: 5tok=0.0%, 10tok=51.8%, 15tok=68.2%, 20tok=75.3%, 25tok=81.3%, 30tok=83.1%, 35tok=85.8%, 40tok=86.8%, 45tok=86.8%, 50tok=89.4%, 55tok=90.0%, 60tok=90.1%, 65tok=91.4%, 70tok=91.4%, 75tok=91.7%, 80tok=91.8%, 85tok=91.8%, 90tok=91.2%, 95tok=91.2%, 100tok=17.8%  monotonic=✗ NON-MONOTONIC
+2026-03-16 07:44:49 - INFO -   Outliers removed: dist=5: 0, dist=10: 0, dist=15: 0, dist=20: 0, dist=25: 0, dist=30: 0, dist=35: 0, dist=40: 0, dist=45: 0, dist=50: 0, dist=55: 0, dist=60: 0, dist=65: 0, dist=70: 0, dist=75: 0, dist=80: 0, dist=85: 0, dist=90: 0, dist=95: 0, dist=100: 0
+2026-03-16 07:44:49 - INFO -   Seed 3 saved.
+2026-03-16 07:44:49 - INFO - 
+  Seed 5/10
+2026-03-16 07:44:49 - INFO - Experiment 1 — seed=4  texts=100
+2026-03-16 07:44:50 - DEBUG -   0/100 processed
+2026-03-16 07:45:53 - INFO -   Degradation: 5tok=0.0%, 10tok=51.7%, 15tok=67.6%, 20tok=75.9%, 25tok=81.6%, 30tok=83.3%, 35tok=85.8%, 40tok=87.1%, 45tok=87.5%, 50tok=89.7%, 55tok=89.9%, 60tok=90.2%, 65tok=91.6%, 70tok=91.6%, 75tok=91.9%, 80tok=91.5%, 85tok=92.0%, 90tok=91.6%, 95tok=91.0%, 100tok=5.1%  monotonic=✗ NON-MONOTONIC
+2026-03-16 07:45:53 - INFO -   Outliers removed: dist=5: 0, dist=10: 0, dist=15: 0, dist=20: 0, dist=25: 0, dist=30: 0, dist=35: 0, dist=40: 0, dist=45: 0, dist=50: 0, dist=55: 0, dist=60: 0, dist=65: 0, dist=70: 0, dist=75: 0, dist=80: 0, dist=85: 0, dist=90: 0, dist=95: 0, dist=100: 0
+2026-03-16 07:45:53 - INFO -   Seed 4 saved.
+2026-03-16 07:45:53 - INFO - 
+  Seed 6/10
+2026-03-16 07:45:53 - INFO - Experiment 1 — seed=5  texts=100
+2026-03-16 07:45:55 - DEBUG -   0/100 processed
+2026-03-16 07:46:58 - INFO -   Degradation: 5tok=0.0%, 10tok=52.3%, 15tok=67.7%, 20tok=75.9%, 25tok=81.6%, 30tok=83.5%, 35tok=85.6%, 40tok=87.4%, 45tok=87.8%, 50tok=90.0%, 55tok=90.1%, 60tok=90.5%, 65tok=91.4%, 70tok=91.5%, 75tok=91.7%, 80tok=91.8%, 85tok=91.8%, 90tok=91.7%, 95tok=90.8%, 100tok=16.8%  monotonic=✗ NON-MONOTONIC
+2026-03-16 07:46:58 - INFO -   Outliers removed: dist=5: 0, dist=10: 0, dist=15: 0, dist=20: 0, dist=25: 0, dist=30: 0, dist=35: 0, dist=40: 0, dist=45: 0, dist=50: 0, dist=55: 0, dist=60: 0, dist=65: 0, dist=70: 0, dist=75: 0, dist=80: 0, dist=85: 0, dist=90: 0, dist=95: 0, dist=100: 0
+2026-03-16 07:46:58 - INFO -   Seed 5 saved.
+2026-03-16 07:46:58 - INFO - 
+  Seed 7/10
+2026-03-16 07:46:58 - INFO - Experiment 1 — seed=6  texts=100
+2026-03-16 07:46:59 - DEBUG -   0/100 processed
+2026-03-16 07:48:02 - INFO -   Degradation: 5tok=0.0%, 10tok=50.6%, 15tok=67.4%, 20tok=74.8%, 25tok=81.1%, 30tok=83.6%, 35tok=85.1%, 40tok=86.7%, 45tok=87.4%, 50tok=89.5%, 55tok=89.9%, 60tok=90.1%, 65tok=91.5%, 70tok=91.6%, 75tok=91.8%, 80tok=91.8%, 85tok=91.8%, 90tok=91.4%, 95tok=91.2%, 100tok=13.6%  monotonic=✗ NON-MONOTONIC
+2026-03-16 07:48:02 - INFO -   Outliers removed: dist=5: 0, dist=10: 0, dist=15: 0, dist=20: 0, dist=25: 0, dist=30: 0, dist=35: 0, dist=40: 0, dist=45: 0, dist=50: 0, dist=55: 0, dist=60: 0, dist=65: 0, dist=70: 0, dist=75: 0, dist=80: 0, dist=85: 0, dist=90: 0, dist=95: 0, dist=100: 0
+2026-03-16 07:48:02 - INFO -   Seed 6 saved.
+2026-03-16 07:48:02 - INFO - 
+  Seed 8/10
+2026-03-16 07:48:02 - INFO - Experiment 1 — seed=7  texts=100
+2026-03-16 07:48:04 - DEBUG -   0/100 processed
+2026-03-16 07:49:07 - INFO -   Degradation: 5tok=0.0%, 10tok=52.2%, 15tok=67.9%, 20tok=75.3%, 25tok=81.3%, 30tok=83.5%, 35tok=85.4%, 40tok=87.3%, 45tok=87.5%, 50tok=89.7%, 55tok=90.0%, 60tok=90.1%, 65tok=91.5%, 70tok=91.5%, 75tok=91.8%, 80tok=91.7%, 85tok=91.8%, 90tok=91.3%, 95tok=91.1%, 100tok=20.2%  monotonic=✗ NON-MONOTONIC
+2026-03-16 07:49:07 - INFO -   Outliers removed: dist=5: 0, dist=10: 0, dist=15: 0, dist=20: 0, dist=25: 0, dist=30: 0, dist=35: 0, dist=40: 0, dist=45: 0, dist=50: 0, dist=55: 0, dist=60: 0, dist=65: 0, dist=70: 0, dist=75: 0, dist=80: 0, dist=85: 0, dist=90: 0, dist=95: 0, dist=100: 0
+2026-03-16 07:49:07 - INFO -   Seed 7 saved.
+2026-03-16 07:49:07 - INFO - 
+  Seed 9/10
+2026-03-16 07:49:07 - INFO - Experiment 1 — seed=8  texts=100
+2026-03-16 07:49:09 - DEBUG -   0/100 processed
+2026-03-16 07:50:12 - INFO -   Degradation: 5tok=0.0%, 10tok=51.5%, 15tok=68.9%, 20tok=75.4%, 25tok=81.9%, 30tok=83.1%, 35tok=85.8%, 40tok=86.8%, 45tok=86.6%, 50tok=89.5%, 55tok=89.8%, 60tok=90.2%, 65tok=91.6%, 70tok=91.7%, 75tok=91.7%, 80tok=91.8%, 85tok=91.7%, 90tok=91.8%, 95tok=91.0%, 100tok=17.4%  monotonic=✗ NON-MONOTONIC
+2026-03-16 07:50:12 - INFO -   Outliers removed: dist=5: 0, dist=10: 0, dist=15: 0, dist=20: 0, dist=25: 0, dist=30: 0, dist=35: 0, dist=40: 0, dist=45: 0, dist=50: 0, dist=55: 0, dist=60: 0, dist=65: 0, dist=70: 0, dist=75: 0, dist=80: 0, dist=85: 0, dist=90: 0, dist=95: 0, dist=100: 0
+2026-03-16 07:50:12 - INFO -   Seed 8 saved.
+2026-03-16 07:50:12 - INFO - 
+  Seed 10/10
+2026-03-16 07:50:12 - INFO - Experiment 1 — seed=9  texts=100
+2026-03-16 07:50:14 - DEBUG -   0/100 processed
+2026-03-16 07:51:18 - INFO -   Degradation: 5tok=0.0%, 10tok=51.0%, 15tok=68.5%, 20tok=75.9%, 25tok=81.6%, 30tok=83.4%, 35tok=86.0%, 40tok=87.0%, 45tok=87.2%, 50tok=89.9%, 55tok=90.1%, 60tok=90.2%, 65tok=91.6%, 70tok=91.7%, 75tok=92.1%, 80tok=92.0%, 85tok=91.8%, 90tok=91.8%, 95tok=90.9%, 100tok=12.2%  monotonic=✗ NON-MONOTONIC
+2026-03-16 07:51:18 - INFO -   Outliers removed: dist=5: 0, dist=10: 0, dist=15: 0, dist=20: 0, dist=25: 0, dist=30: 0, dist=35: 0, dist=40: 0, dist=45: 0, dist=50: 0, dist=55: 0, dist=60: 0, dist=65: 0, dist=70: 0, dist=75: 0, dist=80: 0, dist=85: 0, dist=90: 0, dist=95: 0, dist=100: 0
+2026-03-16 07:51:18 - INFO -   Seed 9 saved.
+2026-03-16 07:51:18 - INFO - 
+Aggregating results across all seeds…
+2026-03-16 07:51:18 - INFO - 
+Generating plots…
+2026-03-16 07:51:18 - INFO - Saved → experiments/exp1_distilgpt2_v2_20260316_074016/visualizations/exp1_degradation_curve.png
+2026-03-16 07:51:18 - INFO - Saved → experiments/exp1_distilgpt2_v2_20260316_074016/visualizations/exp1_statistical_summary.png
+2026-03-16 07:51:19 - INFO - Saved → experiments/exp1_distilgpt2_v2_20260316_074016/visualizations/exp1_raw_attention_boxplot.png
+2026-03-16 07:51:19 - INFO - Saved → experiments/exp1_distilgpt2_v2_20260316_074016/visualizations/exp1_entropy_by_layer.png
+2026-03-16 07:51:19 - INFO - Saved → experiments/exp1_distilgpt2_v2_20260316_074016/visualizations/exp1_seed_heatmap.png
+2026-03-16 07:51:19 - INFO - Saved → experiments/exp1_distilgpt2_v2_20260316_074016/visualizations/exp1_per_seed_lines.png
+2026-03-16 07:51:19 - INFO - 
+======================================================================
+2026-03-16 07:51:19 - INFO - FINAL SUMMARY — DistilGPT-2  (10 seeds)
+2026-03-16 07:51:19 - INFO - ======================================================================
+2026-03-16 07:51:19 - INFO -     Dist   Attn Mean   Attn SD    Degrad %      SD     p-value    Sig
+2026-03-16 07:51:19 - INFO -   ────────────────────────────────────────────────────────────────────
+2026-03-16 07:51:19 - INFO -        5    0.018373  0.000172       +0.00%    0.94         nan      ✗
+2026-03-16 07:51:19 - INFO -       10    0.008863  0.000109      +51.76%    0.59    5.14e-17      ✓
+2026-03-16 07:51:19 - INFO -       15    0.005858  0.000077      +68.12%    0.42    1.05e-17      ✓
+2026-03-16 07:51:19 - INFO -       20    0.004493  0.000045      +75.54%    0.24    4.19e-18      ✓
+2026-03-16 07:51:19 - INFO -       25    0.003404  0.000032      +81.47%    0.17    8.84e-19      ✓
+2026-03-16 07:51:19 - INFO -       30    0.003062  0.000050      +83.34%    0.27    2.74e-19      ✓
+2026-03-16 07:51:19 - INFO -       35    0.002647  0.000045      +85.59%    0.25    1.39e-18      ✓
+2026-03-16 07:51:19 - INFO -       40    0.002377  0.000037      +87.06%    0.20    6.07e-19      ✓
+2026-03-16 07:51:19 - INFO -       45    0.002333  0.000070      +87.30%    0.38    5.48e-19      ✓
+2026-03-16 07:51:19 - INFO -       50    0.001902  0.000031      +89.65%    0.17    7.89e-19      ✓
+2026-03-16 07:51:19 - INFO -       55    0.001851  0.000035      +89.93%    0.19    4.80e-19      ✓
+2026-03-16 07:51:19 - INFO -       60    0.001793  0.000024      +90.24%    0.13    4.94e-19      ✓
+2026-03-16 07:51:19 - INFO -       65    0.001560  0.000022      +91.51%    0.12    2.03e-19      ✓
+2026-03-16 07:51:19 - INFO -       70    0.001548  0.000017      +91.57%    0.09    1.81e-19      ✓
+2026-03-16 07:51:19 - INFO -       75    0.001508  0.000030      +91.79%    0.17    1.57e-19      ✓
+2026-03-16 07:51:19 - INFO -       80    0.001510  0.000022      +91.78%    0.12    2.41e-19      ✓
+2026-03-16 07:51:19 - INFO -       85    0.001505  0.000019      +91.81%    0.10    1.60e-19      ✓
+2026-03-16 07:51:19 - INFO -       90    0.001551  0.000029      +91.56%    0.16    3.55e-19      ✓
+2026-03-16 07:51:19 - INFO -       95    0.001658  0.000037      +90.98%    0.20    1.93e-19      ✓
+2026-03-16 07:51:19 - INFO -      100    0.015585  0.000865      +15.18%    4.71    6.72e-06      ✓
+2026-03-16 07:51:19 - INFO -   ────────────────────────────────────────────────────────────────────
+2026-03-16 07:51:19 - INFO -   Monotonic curve: ✗ NO — investigate distance 20
+2026-03-16 07:51:19 - INFO - 
+✓ All results saved to: experiments/exp1_distilgpt2_v2_20260316_074016
+2026-03-16 07:51:19 - INFO - ======================================================================
